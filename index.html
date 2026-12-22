@@ -1,0 +1,15 @@
+<!doctype html><html lang="si"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><title>RYDEX Taxi | Customer</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand-wrap"><img class="brand-logo" src="../logo.png" alt="RYDEX logo"><div class="brand">RYDEX <span>THREE WHEEL TAXI</span></div></div><div class="tag">CUSTOMER APP</div></header>
+<main><section class="hero"><div class="eyebrow">YOUR RIDE, YOUR WAY</div><h1>ත්‍රීවීල් එකක්<br><em>දැන්ම Book කරන්න.</em></h1><p>ඔබේ ගමනාන්තය ඇතුළත් කර Hire Request එක යවන්න.</p></section>
+<section class="panel"><h2>ගමන් විස්තර</h2><form id="booking">
+<label>ඔබේ නම<input id="name" required placeholder="නම ඇතුළත් කරන්න"></label>
+<label>දුරකථන අංකය<input id="phone" required inputmode="tel" placeholder="07X XXX XXXX"></label>
+<label>සේවා ප්‍රදේශය<select id="area" required><option value="">ප්‍රදේශය තෝරන්න</option></select></label>
+<label>Pickup Location<input id="pickup" required placeholder="ඔබ සිටින ස්ථානය"></label>
+<label>Destination<input id="destination" required placeholder="යන්න ඕන තැන"></label>
+<label>ගෙවීමේ ක්‍රමය<select id="payment"><option value="cash">Cash</option><option value="online">Online Payment</option></select></label>
+<button class="secondary" type="button" id="locate">◎ මගේ Location එක ගන්න</button>
+<button class="primary" type="submit">ත්‍රීවීල් එකක් Book කරන්න <span>→</span></button>
+</form><div id="notice" class="notice"></div></section>
+<section id="status" class="panel hidden"><div class="eyebrow">BOOKING STATUS</div><h2 id="statusTitle">Request sent</h2><p id="statusText"></p><div class="rideid" id="rideId"></div></section>
+<footer>© RYDEX Three Wheel Taxi · Safe rides, better journeys</footer></main><script src="app.js"></script></body></html>
